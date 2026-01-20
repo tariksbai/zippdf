@@ -1,0 +1,21 @@
+{
+    "name": "zippdf/zippdf",
+    "description": "ZipPDF - Application de génération de PDF personnalisés avec filigrane",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "ZipPDF\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ZipPDF Team",
+            "email": "admin@zippdf.local"
+        }
+    ]
+}

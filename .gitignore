@@ -1,0 +1,60 @@
+# ZipPDF - Git Ignore
+
+# Dépendances
+/vendor/
+node_modules/
+__pycache__/
+*.pyc
+
+# Environnement
+.env
+.env.local
+
+# Configuration locale
+config/config.local.php
+
+# Fichiers uploadés et générés
+storage/users/*
+storage/projects/*
+!storage/users/.gitkeep
+!storage/projects/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# IDE et éditeurs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Composer
+composer.lock
+composer.phar
+
+# Fichiers temporaires
+tmp/
+temp/
+cache/
+
+# Sauvegardes
+*.bak
+*.backup
+*.old
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+desktop.ini
+ehthumbs.db
+
+# Certificats SSL
+*.pem
+*.key
+*.crt
