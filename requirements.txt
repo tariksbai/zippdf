@@ -1,0 +1,6 @@
+# ZipPDF - Dépendances Python
+# Installation: pip install -r requirements.txt
+
+PyPDF2==3.0.1
+reportlab==4.0.7
+Pillow==10.1.0
